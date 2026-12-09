@@ -10,7 +10,9 @@
 
 ### 👩‍💻 About me
 
-I'm a systems analyst and full-stack web developer. I build products for real businesses: a loyalty club for a restaurant, a management system for a machine shop, and a website with a custom CMS for a coaching brand.
+👋 Hi! I'm Montserrat, a systems analyst and web developer from Córdoba, Argentina. I love taking an idea from a rough sketch to a product people use every day, working across the whole stack: interface, backend, database and deployment.
+
+💡 I'd describe myself as curious, organized and hands-on. I like breaking complex problems into small steps, asking "why" until the real need shows up, and learning whatever a project calls for. I'm always open to new projects and collaborations.
 
 - 🤖 I focus on **automating processes with AI**, so repetitive work takes less time.
 - 🔐 My next goal is to specialize in **cybersecurity**, and I already apply it: hashed tokens, RLS and no secrets in the browser.
