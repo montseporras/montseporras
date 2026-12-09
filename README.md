@@ -29,7 +29,7 @@
 | **[FS · Web + CMS](https://github.com/montseporras/landing-web)** | Personal brand website with a custom CMS to edit content without touching code | Next.js · TypeScript · Supabase | [Demo](https://landing-web-eight-ochre.vercel.app) |
 | **[Household Shopping](https://github.com/montseporras/SuperMkt-App)** | Shared shopping list that opens from an NFC tag, with no sign-up and secure token-based access | Next.js 16 · Postgres · Tailwind · shadcn/ui | [Demo](https://supermarket-fawn-tau.vercel.app) |
 | **[Order Tracking](https://github.com/montseporras/Package-tracking)** | Order tracking for a clinic: statuses, history, filters and metrics | React · Vite · Express · SQLite | [Demo](https://package-tracking-two.vercel.app) |
-| **[El Pana](https://github.com/montseporras/El-Pana)** | Online ordering for a food business, with a cart and orders sent via WhatsApp | HTML · CSS · JavaScript | [Demo](https://montseporras.github.io/El-Pana/) |
+| **[El Pana](https://github.com/deniisenagel05-source/elPana)** | Online ordering app for a Venezuelan food business: catalog, cart, delivery cost by distance on a map, orders via WhatsApp and an admin panel. Built with a teammate | React · Vite · Leaflet · Node.js · Express · SQLite | |
 
 ---
 
@@ -61,7 +61,6 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 ---
 
