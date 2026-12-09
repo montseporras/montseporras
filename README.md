@@ -14,8 +14,8 @@ I'm a systems analyst and full-stack web developer. I build products for real bu
 
 - 🤖 I focus on **automating processes with AI**, so repetitive work takes less time.
 - 🔐 My next goal is to specialize in **cybersecurity**, and I already apply it: hashed tokens, RLS and no secrets in the browser.
-- 🧪 I like tested code: the Vitto Club backend has more than 1,500 tests.
-- 🌱 Right now: finishing Sprint 5 of Vitto Club (missions, notifications and stats).
+- 🧩 I enjoy turning messy, real-world workflows into simple tools that people actually use.
+- 🌱 Currently learning more about application security and how to bring AI agents into everyday work.
 
 ---
 
@@ -67,4 +67,3 @@ I'm a systems analyst and full-stack web developer. I build products for real bu
 
 <a href="https://montseporras.github.io/My-Portfolio/"><img src="https://img.shields.io/badge/Portfolio-22C55E?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/montserrat-porras-493411218/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://montseporras.github.io/My-Portfolio/assets/documents/cv-montserrat-porras.pdf"><img src="https://img.shields.io/badge/Resume%20(PDF%2C%20Spanish)-111827?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume, PDF in Spanish" /></a>
