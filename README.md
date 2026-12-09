@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=22C55E&center=true&vCenter=true&width=600&lines=Hi%2C+I%27m+Montserrat+Porras;Full-stack+web+developer;Systems+Analyst+student+%40+UTN;Automating+with+AI+%F0%9F%A4%96;Heading+into+cybersecurity+%F0%9F%94%90" alt="Hi, I'm Montserrat Porras" />
 
-📍 Córdoba, Argentina · 🌐 [Portfolio](https://montseporras.github.io/My-Portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/montserrat-porras-493411218/)
+📍 New Zealand · 🌐 [Portfolio](https://montseporras.github.io/My-Portfolio/) · 💼 [LinkedIn](https://www.linkedin.com/in/montserrat-porras-493411218/)
 
 </div>
 
@@ -10,7 +10,7 @@
 
 ### 👩‍💻 About me
 
-👋 Hi! I'm Montserrat, a full-stack web developer from Córdoba, Argentina, studying to become a Systems Analyst at UTN (degree in progress). I love taking an idea from a rough sketch to a product people use every day, working across the whole stack: interface, backend, database and deployment.
+👋 Hi! I'm Montserrat, a full-stack web developer based in New Zealand, studying to become a Systems Analyst at UTN (degree in progress). I love taking an idea from a rough sketch to a product people use every day, working across the whole stack: interface, backend, database and deployment.
 
 💡 I'd describe myself as curious, organized and hands-on. I like breaking complex problems into small steps, asking "why" until the real need shows up, and learning whatever a project calls for. I'm always open to new projects and collaborations.
 
