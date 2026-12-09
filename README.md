@@ -30,7 +30,7 @@
 | **[HomeFlow](https://github.com/montseporras/household-chores)** | Shared household chores app: roles, assignees, recurring tasks, calendar, history and stats | Next.js · TypeScript · Prisma · PostgreSQL | [Demo](https://homeflow-theta-sage.vercel.app) |
 | **[Household Shopping](https://github.com/montseporras/SuperMkt-App)** | Shared shopping list that opens from an NFC tag, with no sign-up and secure token-based access | Next.js 16 · Postgres · Tailwind · shadcn/ui | [Demo](https://supermarket-fawn-tau.vercel.app) |
 | **[Order Tracking](https://github.com/montseporras/Package-tracking)** | Order tracking for a clinic: statuses, history, filters and metrics | React · Vite · Express · SQLite |  |
-| **[El Pana](https://github.com/deniisenagel05-source/elPana)** | Online ordering app for a Venezuelan food business: catalog, cart, delivery cost by distance on a map, orders via WhatsApp and an admin panel. Built with a teammate | React · Vite · Leaflet · Node.js · Express · SQLite | |
+| **[El Pana](https://github.com/deniisenagel05-source/elPana)** | Online ordering app for a Venezuelan food business: catalog, cart, delivery cost by distance on a map, orders via WhatsApp and an admin panel | React · Vite · Leaflet · Node.js · Express · SQLite | |
 
 ---
 
