@@ -25,7 +25,7 @@
 
 | Project | What it does | Stack | |
 |---|---|---|---|
-| **[Vitto Club](https://github.com/montseporras/Vitto-Club)** | Loyalty platform for a restaurant: points, levels, missions and rewards, with panels for customers, cashiers and admins | NestJS · Prisma · PostgreSQL · React · Docker · GitHub Actions | [Demo](https://vitto-club.vercel.app) |
+| **[Vitto Club](https://github.com/montseporras/Vitto-Club)** | Loyalty platform for a restaurant: points, levels, missions and rewards, with panels for customers, cashiers and admins. Built with a team | NestJS · Prisma · PostgreSQL · React · Docker · GitHub Actions | [Demo](https://vitto-club.vercel.app) |
 | **[FS · Web + CMS](https://github.com/montseporras/landing-web)** | Personal brand website with a custom CMS to edit content without touching code | Next.js · TypeScript · Supabase | [Demo](https://landing-web-eight-ochre.vercel.app) |
 | **[HomeFlow](https://github.com/montseporras/household-chores)** | Shared household chores app: roles, assignees, recurring tasks, calendar, history and stats | Next.js · TypeScript · Prisma · PostgreSQL | [Demo](https://homeflow-theta-sage.vercel.app) |
 | **[Household Shopping](https://github.com/montseporras/SuperMkt-App)** | Shared shopping list that opens from an NFC tag, with no sign-up and secure token-based access | Next.js 16 · Postgres · Tailwind · shadcn/ui | [Demo](https://supermarket-fawn-tau.vercel.app) |
